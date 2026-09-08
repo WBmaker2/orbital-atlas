@@ -1,0 +1,283 @@
+{
+  "service": "Higgsfield + OpenAI image generation",
+  "scientific_references": [
+    {
+      "topic": "Mercury craters and ray systems",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "topic": "Venus global cloud deck",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "topic": "Saturn cloud stripes and rings",
+      "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "topic": "Uranus pale blue-green appearance",
+      "url": "https://www.nasa.gov/image-article/crescent-planet/"
+    },
+    {
+      "topic": "2024 Uranus and Neptune colour re-evaluation",
+      "url": "https://www.ox.ac.uk/news/2024-01-05-new-images-reveal-what-neptune-and-uranus-really-look-0"
+    },
+    {
+      "topic": "Neptune facts and atmospheric features",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+      "topic": "Sun facts, layers, temperature and differential rotation",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "topic": "Sun radius and mass",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    {
+      "topic": "JPL astronomical parameters used by the solar system model",
+      "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+  ],
+  "generation_attempts": [
+    {
+      "attempt": 1,
+      "status": "submission_failed",
+      "submitted_at": "2026-09-08",
+      "requested_model": "nano_banana_pro",
+      "requested_aspect_ratio": "2:1",
+      "server_adjusted_aspect_ratio": "16:9",
+      "count_per_request": 1,
+      "request_count": 5,
+      "submitted_count": 0,
+      "job_ids": [],
+      "error": "Out of credits on free (null) plan in Private workspace.",
+      "prompts": {
+        "mercury": "Full rectangular seamless flat albedo UV map, equirectangular 2:1: neutral gray Mercury with dense impact craters, crisp rims, ejecta blankets and bright radial ray systems; uniform diffuse lighting; no sphere, globe, rings, stars or text.",
+        "venus": "Full rectangular seamless flat albedo UV map, equirectangular 2:1: pale cream Venus with a thick global cloud deck and soft atmospheric bands, no visible lava or surface; uniform diffuse lighting; no sphere, globe, rings, stars or text.",
+        "saturn": "Full rectangular seamless flat albedo UV map, equirectangular 2:1: pale yellow-gold Saturn with soft horizontal cloud bands, muted ochre stripes and subtle storm texture; uniform diffuse lighting; no sphere, globe, rings, stars or text.",
+        "uranus": "Full rectangular seamless flat albedo UV map, equirectangular 2:1: pale cyan blue-green Uranus with subtle horizontal bands and faint polar haze; uniform diffuse lighting; no sphere, globe, rings, stars or text.",
+        "neptune": "Full rectangular seamless flat albedo UV map, equirectangular 2:1: moderate pale cyan-blue Neptune lighter than saturated navy, delicate bands and fine white cloud streaks; uniform diffuse lighting; no sphere, globe, rings, stars or text."
+      }
+    }
+  ],
+  "assets": [
+    {
+      "file": "jupiter.jpg",
+      "provider": "Higgsfield",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3J2F58Y7DllZ8Da7rndS5Rnpw6t/hf_20260908_071331_26c0453a-05da-4450-9394-1ddb40d0ac78.png",
+      "job_id": "26c0453a-05da-4450-9394-1ddb40d0ac78",
+      "job_ids": [
+        "26c0453a-05da-4450-9394-1ddb40d0ac78"
+      ],
+      "generated_at": "2026-09-08T07:13:31",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "nano_banana_pro",
+      "actual_model": "nano_banana_2",
+      "prompt": "Seamless equirectangular 2:1 albedo texture map of Jupiter for a 3D sphere. Rectangular edge-to-edge surface texture, creamy ivory and amber brown horizontal cloud bands, fine turbulent wisps, iconic Great Red Spot in southern latitude. Uniform illumination, no globe silhouette, no space, no shadows, no text. Detailed scientific-style artistic interpretation.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "16:9",
+      "source_format": "PNG",
+      "source_dimensions": "2752x1536",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1834x1024",
+      "sha256": "1dab4051ce2eecaf383161fef928ddf6997024c8f893436756f82ef7f2f09146",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary texture and is not an observational or scientifically accurate map of Jupiter."
+    },
+    {
+      "file": "galaxy.jpg",
+      "provider": "Higgsfield",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3J2F58Y7DllZ8Da7rndS5Rnpw6t/hf_20260908_071331_7a72a875-b94f-4d6e-ac5a-d4dbd5948b09.png",
+      "job_id": "7a72a875-b94f-4d6e-ac5a-d4dbd5948b09",
+      "job_ids": [
+        "7a72a875-b94f-4d6e-ac5a-d4dbd5948b09"
+      ],
+      "generated_at": "2026-09-08T07:13:31",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "nano_banana_pro",
+      "actual_model": "nano_banana_2",
+      "prompt": "Quiet deep-space astronomical visualization of the Milky Way viewed from above at a slight oblique angle, entire spiral galaxy visible, graceful detailed blue white spiral arms and small warm luminous core, restrained fine stars on near-black navy background, lots of negative space, refined realistic astronomy museum exhibit, cinematic but scientifically inspired, no planets in foreground, no text or labels. Illustration not an observational photograph.",
+      "requested_aspect_ratio": "16:9",
+      "returned_aspect_ratio": "16:9",
+      "source_format": "PNG",
+      "source_dimensions": "2752x1536",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "2048x1143",
+      "sha256": "7a1f62543ff42baaa46ca5beddde1813578dce8bbb8c4b48c6d2058796768ce5",
+      "artistic_not_observational": true,
+      "statement": "This is an illustration and artistic, generated astronomical visualization, not an observational photograph."
+    },
+    {
+      "file": "mars.jpg",
+      "provider": "Higgsfield",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3J2F58Y7DllZ8Da7rndS5Rnpw6t/hf_20260908_071331_f8354100-a2fc-4199-8636-1d16a8fd3f7f.png",
+      "job_id": "f8354100-a2fc-4199-8636-1d16a8fd3f7f",
+      "job_ids": [
+        "f8354100-a2fc-4199-8636-1d16a8fd3f7f"
+      ],
+      "generated_at": "2026-09-08T07:13:31",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "nano_banana_pro",
+      "actual_model": "nano_banana_2",
+      "prompt": "Seamless equirectangular 2:1 albedo texture map of Mars for 3D sphere. Full rectangular edge-to-edge rusty terracotta red surface with dark basalt fields, subtle craters, enormous canyon system, small whitish polar regions. Uniform illumination, no lighting or shadows, no globe silhouette, no stars, no text. Detailed scientific-style artistic interpretation.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "16:9",
+      "source_format": "PNG",
+      "source_dimensions": "2752x1536",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1834x1024",
+      "sha256": "440f99fefcf0b484ea78f6b9059c16568b4fd0da4f50136f783817213dc4a051",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary texture and is not an observational photograph or scientifically accurate map of Mars."
+    },
+    {
+      "file": "earth.jpg",
+      "provider": "Higgsfield",
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3J2F58Y7DllZ8Da7rndS5Rnpw6t/hf_20260908_071331_5518d9e4-925e-42a2-8115-fddb783d0722.png",
+      "job_id": "5518d9e4-925e-42a2-8115-fddb783d0722",
+      "job_ids": [
+        "5518d9e4-925e-42a2-8115-fddb783d0722"
+      ],
+      "generated_at": "2026-09-08T07:13:31",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "nano_banana_pro",
+      "actual_model": "nano_banana_2",
+      "prompt": "A seamless equirectangular 2:1 albedo texture map of planet Earth for wrapping on a 3D sphere in an educational solar system explorer. Full rectangular world map with recognizable continents, deep sapphire oceans, natural green brown land, realistic white cloud swirls and polar ice. Flat uniformly illuminated surface texture, no globe silhouette, no lighting or shadows, no stars, no labels, no text, fills edge to edge. Artistic astronomical visualization.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "16:9",
+      "source_format": "PNG",
+      "source_dimensions": "2752x1536",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1834x1024",
+      "sha256": "08954a6165ca9f7b70002f80d9caeae30f4ef42470e3d0552da23723e7fc2efe",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic astronomical visualization and is not an observational photograph or scientifically accurate map of Earth."
+    },
+    {
+      "file": "mercury.jpg",
+      "provider": "OpenAI (ChatGPT native image generation)",
+      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-2ec4d2fd-da3d-484b-9795-39815422358d.png",
+      "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
+      "job_ids": [],
+      "generated_at": "2026-09-08",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "ChatGPT native image generation",
+      "actual_model": "OpenAI image generation",
+      "prompt": "Create a full rectangular seamless flat albedo UV map for the planet Mercury, equirectangular 2:1 texture. Neutral gray rocky surface with dense overlapping impact craters of varied sizes, crisp crater rims, subtle ejecta blankets, and several bright radial ray systems. Uniform diffuse lighting, no cast shadows, no perspective, no sphere or globe silhouette, no rings baked in, no stars, no text, no labels, no borders. Realistic educational planetary cartography appearance designed to wrap onto a 3D sphere.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "2:1",
+      "source_format": "PNG",
+      "source_dimensions": "1774x887",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1774x887",
+      "sha256": "14fc563f8c1eb2190fd4a1c842bfe09c115a483fa977b7f1ac628ec942f4cc6d",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary UV texture and is not an observational or scientifically accurate map of Mercury."
+    },
+    {
+      "file": "venus.jpg",
+      "provider": "OpenAI (ChatGPT native image generation)",
+      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-727efa85-6cbc-4317-9587-5165a2d69a91.png",
+      "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
+      "job_ids": [],
+      "generated_at": "2026-09-08",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "ChatGPT native image generation",
+      "actual_model": "OpenAI image generation",
+      "prompt": "Create a full rectangular seamless flat albedo UV map for the planet Venus, equirectangular 2:1 texture. Pale cream and warm ivory thick global cloud deck with soft layered swirling atmospheric bands and subtle hazy variation, with no visible lava or surface. Uniform diffuse lighting, no cast shadows, no perspective, no sphere or globe silhouette, no rings baked in, no stars, no text, no labels, no borders. Realistic educational planetary cartography appearance designed to wrap onto a 3D sphere.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "2:1",
+      "source_format": "PNG",
+      "source_dimensions": "1774x887",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1774x887",
+      "sha256": "ba61ec3f832bdf4a3e5f8c9d7bafcd67fa112c953b4dfcf397d9338311def5dc",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary UV texture and is not an observational or scientifically accurate map of Venus."
+    },
+    {
+      "file": "saturn.jpg",
+      "provider": "OpenAI (ChatGPT native image generation)",
+      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-666a16c3-b10d-4707-ba85-25689ff39a1d.png",
+      "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
+      "job_ids": [],
+      "generated_at": "2026-09-08",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "ChatGPT native image generation",
+      "actual_model": "OpenAI image generation",
+      "prompt": "Create a full rectangular seamless flat albedo UV map for the planet Saturn, equirectangular 2:1 texture. Pale yellow gold gas giant with many soft horizontal cloud bands, delicate cream and muted ochre stripes, subtle storm texture, and gentle latitude variation. Uniform diffuse lighting, no cast shadows, no perspective, no sphere or globe silhouette, no rings baked in, no stars, no text, no labels, no borders. Realistic educational planetary cartography appearance designed to wrap onto a 3D sphere.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "2:1",
+      "source_format": "PNG",
+      "source_dimensions": "1774x887",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1774x887",
+      "sha256": "2e147a64c01e004788c1267d7f2121987e648a337cd79b54bcbeb39a064ed880",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary UV texture and is not an observational or scientifically accurate map of Saturn."
+    },
+    {
+      "file": "uranus.jpg",
+      "provider": "OpenAI (ChatGPT native image generation)",
+      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-0c0f3f21-22b0-4b51-833f-465888f48f98.png",
+      "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
+      "job_ids": [],
+      "generated_at": "2026-09-08",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "ChatGPT native image generation",
+      "actual_model": "OpenAI image generation",
+      "prompt": "Create a full rectangular seamless flat albedo UV map for the planet Uranus, equirectangular 2:1 texture. Pale cyan blue-green ice giant with extremely subtle horizontal bands, faint polar haze, and restrained soft atmospheric gradients, recognizable but understated. Uniform diffuse lighting, no cast shadows, no perspective, no sphere or globe silhouette, no rings baked in, no stars, no text, no labels, no borders. Realistic educational planetary cartography appearance designed to wrap onto a 3D sphere.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "2:1",
+      "source_format": "PNG",
+      "source_dimensions": "1774x887",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1774x887",
+      "sha256": "2bddb88373cad92c833d4af40c0da233c618963b93a5da53d1c0a7d5c9c1a8a6",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary UV texture and is not an observational or scientifically accurate map of Uranus."
+    },
+    {
+      "file": "neptune.jpg",
+      "provider": "OpenAI (ChatGPT native image generation)",
+      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-c1cbbbb5-2883-4d59-b708-fad22024cee2.png",
+      "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
+      "job_ids": [],
+      "generated_at": "2026-09-08",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "ChatGPT native image generation",
+      "actual_model": "OpenAI image generation",
+      "prompt": "Create a full rectangular seamless flat albedo UV map for the planet Neptune, equirectangular 2:1 texture. Moderate pale cyan blue and teal ice giant, clearly lighter than saturated navy, with delicate horizontal bands and a few fine white cloud streaks, modest contrast and restrained realism reflecting the 2024 pale greenish-blue colour re-evaluation. Uniform diffuse lighting, no cast shadows, no perspective, no sphere or globe silhouette, no rings baked in, no stars, no text, no labels, no borders. Realistic educational planetary cartography appearance designed to wrap onto a 3D sphere.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "2:1",
+      "source_format": "PNG",
+      "source_dimensions": "1774x887",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1774x887",
+      "sha256": "80d2d2903a9134af93b4b112503bfafcb823af0d6d39efdc9abe5303b010481c",
+      "artistic_not_observational": true,
+      "statement": "This is an artistic, generated planetary UV texture and is not an observational or scientifically accurate map of Neptune."
+    },
+    {
+      "file": "sun.jpg",
+      "provider": "OpenAI (ChatGPT native image generation)",
+      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a080b2-5c8f-7d70-968f-d1796e6e317b/exec-e737f659-0206-4bf9-a3a1-22561b3706e2.png",
+      "generation_batch_id": "01a080b2-5c8f-7d70-968f-d1796e6e317b",
+      "job_ids": [],
+      "generated_at": "2026-09-08",
+      "downloaded_at": "2026-09-08",
+      "requested_model": "ChatGPT native image generation",
+      "actual_model": "OpenAI image generation",
+      "prompt": "Full rectangular seamless flat 2:1 Sun photosphere texture map with fine solar granulation and small sunspot groups; uniform illumination; no globe, flares, corona, labels or text; orange-gold scientifically inspired false-color visualization.",
+      "requested_aspect_ratio": "2:1",
+      "returned_aspect_ratio": "2:1",
+      "source_format": "PNG",
+      "source_dimensions": "1774x887",
+      "bundled_format": "JPEG",
+      "bundled_dimensions": "1774x887",
+      "sha256": "c30a9c7c7905856c8d03222f582015971fe55c20c43a7e2c06ff473526e22842",
+      "artistic_not_observational": true,
+      "statement": "색상과 대비를 조정한 생성 태양 광구 텍스처이며 실제 관측 사진이 아닙니다."
+    }
+  ]
+}
