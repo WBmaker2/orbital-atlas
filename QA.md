@@ -24,7 +24,7 @@ ego-browser screenshot capture failed three times (two CDP timeouts, then an una
 
 JPL approximate J2000 elements initialize independent Sun–planet Newtonian integrations. This is not a live ephemeris or a full interacting planetary N-body model. Planet–planet perturbations and relativity are omitted. Earth uses the approximate Earth–Moon barycenter elements. Visual orbit compression, enlarged planet sizes, generated textures, galaxy context, and layer cutaways are labeled illustrative. True-scale surface viewing uses a common distance/radius conversion.
 
-No VoiceOver testing or audio features were included. No public deployment is claimed; the handoff includes a local preview, complete source and a production build.
+No VoiceOver testing or audio features were included. The production build is published through GitHub Pages at https://wbmaker2.github.io/orbital-atlas/.
 
 ## Final browser QA — 2026-09-08
 
@@ -47,3 +47,11 @@ The parent verified the live Sun flow at `http://localhost:5183/` and the persis
 - The mobile check at 320 px kept document and viewport width equal with no horizontal overflow in both Sun overview and interior states.
 - The eight planet selections and interior layers remained regression-clean. Existing orbit physics stayed at eight integrated planets, and the full Vitest suite passed all 15 tests; `npm run check` completed successfully.
 - No runtime errors or console errors were observed. No VoiceOver or screenshot-based verification is claimed.
+
+## GitHub Pages release — 2026-09-08
+
+- Repository: `https://github.com/WBmaker2/orbital-atlas`
+- Commit: `867924640b53a9580dae43b7bae0c7930897e002`
+- Workflow: `https://github.com/WBmaker2/orbital-atlas/actions/runs/34221993859`
+- Published app: `https://wbmaker2.github.io/orbital-atlas/`
+- Public smoke check returned HTTP 200, showed `은하 전체 보기 / 01`, and transitioned to `태양계 / 01` after the `태양계로 들어가기` action. The deployed page requested the base-prefixed galaxy, eight planet, Sun and provenance assets.

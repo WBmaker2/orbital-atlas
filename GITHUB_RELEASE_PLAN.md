@@ -26,3 +26,10 @@
 - 기존 태양계 시뮬레이션, 한국어 UI, 태양·행성 선택, 텍스처와 내부 구조를 유지합니다.
 - GitHub 인증은 현재 로그인된 `WBmaker2` 계정을 사용합니다.
 - 저장소 이름은 `orbital-atlas`로 사용하고, 배포 URL은 실제 생성 결과를 최종 기록합니다.
+
+## Release result
+
+- Repository: https://github.com/WBmaker2/orbital-atlas
+- Published Pages site: https://wbmaker2.github.io/orbital-atlas/
+- Initial release commit: `867924640b53a9580dae43b7bae0c7930897e002`
+- Successful workflow: https://github.com/WBmaker2/orbital-atlas/actions/runs/34221993859
