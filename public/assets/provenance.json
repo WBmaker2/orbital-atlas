@@ -156,7 +156,7 @@
     {
       "file": "mercury.jpg",
       "provider": "OpenAI (ChatGPT native image generation)",
-      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-2ec4d2fd-da3d-484b-9795-39815422358d.png",
+      "source_file": "~/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-2ec4d2fd-da3d-484b-9795-39815422358d.png",
       "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
       "job_ids": [],
       "generated_at": "2026-09-08",
@@ -177,7 +177,7 @@
     {
       "file": "venus.jpg",
       "provider": "OpenAI (ChatGPT native image generation)",
-      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-727efa85-6cbc-4317-9587-5165a2d69a91.png",
+      "source_file": "~/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-727efa85-6cbc-4317-9587-5165a2d69a91.png",
       "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
       "job_ids": [],
       "generated_at": "2026-09-08",
@@ -198,7 +198,7 @@
     {
       "file": "saturn.jpg",
       "provider": "OpenAI (ChatGPT native image generation)",
-      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-666a16c3-b10d-4707-ba85-25689ff39a1d.png",
+      "source_file": "~/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-666a16c3-b10d-4707-ba85-25689ff39a1d.png",
       "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
       "job_ids": [],
       "generated_at": "2026-09-08",
@@ -219,7 +219,7 @@
     {
       "file": "uranus.jpg",
       "provider": "OpenAI (ChatGPT native image generation)",
-      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-0c0f3f21-22b0-4b51-833f-465888f48f98.png",
+      "source_file": "~/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-0c0f3f21-22b0-4b51-833f-465888f48f98.png",
       "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
       "job_ids": [],
       "generated_at": "2026-09-08",
@@ -240,7 +240,7 @@
     {
       "file": "neptune.jpg",
       "provider": "OpenAI (ChatGPT native image generation)",
-      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-c1cbbbb5-2883-4d59-b708-fad22024cee2.png",
+      "source_file": "~/.codex/generated_images/01a08073-fa24-70b2-80ab-47e0c36d82eb/exec-c1cbbbb5-2883-4d59-b708-fad22024cee2.png",
       "generation_batch_id": "01a08073-fa24-70b2-80ab-47e0c36d82eb",
       "job_ids": [],
       "generated_at": "2026-09-08",
@@ -261,7 +261,7 @@
     {
       "file": "sun.jpg",
       "provider": "OpenAI (ChatGPT native image generation)",
-      "source_file": "/Users/kimhongnyeon/.codex/generated_images/01a080b2-5c8f-7d70-968f-d1796e6e317b/exec-e737f659-0206-4bf9-a3a1-22561b3706e2.png",
+      "source_file": "~/.codex/generated_images/01a080b2-5c8f-7d70-968f-d1796e6e317b/exec-e737f659-0206-4bf9-a3a1-22561b3706e2.png",
       "generation_batch_id": "01a080b2-5c8f-7d70-968f-d1796e6e317b",
       "job_ids": [],
       "generated_at": "2026-09-08",
